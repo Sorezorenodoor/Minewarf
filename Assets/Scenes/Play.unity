@@ -288,7 +288,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   width: 8
   height: 10
-  tilePrefab: {fileID: 3788732918789185099, guid: 87746b287409dad4b99493964a5f8284, type: 3}
+  tilePrefab: {fileID: 1690104859132645608, guid: cf909a21d18e5e542b5130523ad654eb, type: 3}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
