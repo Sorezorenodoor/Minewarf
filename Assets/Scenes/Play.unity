@@ -289,6 +289,9 @@ MonoBehaviour:
   width: 8
   height: 10
   tilePrefab: {fileID: 1690104859132645608, guid: cf909a21d18e5e542b5130523ad654eb, type: 3}
+  playTilePrefab: {fileID: 8377865801512160008, guid: 8ef2aec0f7f2210408fda40939aa7987, type: 3}
+  outerPositions: []
+  innerPositions: []
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
